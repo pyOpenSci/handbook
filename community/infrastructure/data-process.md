@@ -184,8 +184,11 @@ an older bot pull request after your edit can drop your change.
 (update-your-name)=
 ### Update your name on the website
 
-Is your name missing or not quite right on our website? Anyone can fix this,
-for themselves or for someone else with their okay:
+When we add you to our website, we pull your name from your GitHub profile.
+If your profile only lists your first name, that's all we show. If your profile doesn't
+list a name, your full name will be missing from our website too.
+
+You can change how your name appears on the pyOpenSci by opening a pull request:
 
 1. Open [`data/contributors.yml`][contributors-yml] and search for your GitHub
    username.
@@ -196,7 +199,8 @@ This updates your name on the
 [Our Community page](https://www.pyopensci.org/our-community/) and, if you're
 an editor, in the
 [editorial board listing](https://www.pyopensci.org/about-peer-review/index.html#meet-our-editorial-board)
-too. Our workflows won't overwrite it.
+too. Once your pull request is merged, our workflows keep the name you chose,
+even if your GitHub profile says something different.
 
 (update-the-advisory-council)=
 ### Update the advisory council
