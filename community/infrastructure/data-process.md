@@ -166,9 +166,10 @@ on `main`, the Monday workflow keeps them:
 * **Title** (`title`), the role shown on their card. Editor titles still
   come from the [editorial workflow](editorial-teams). Other titles, such
   as Advisory Council or Executive Director, stay as you write them.
-* **Name** (`name`). A users name on GitHub is sometimes missing and also not
+* **Name** (`name`). A user's name on GitHub is sometimes missing and also not
   always someone's preferred name, so you can update it here.
-  Our data procedss workflow never overwrites a name that is already in the file.
+  Our data process workflow never overwrites a name that is already in the file.
+  See [Update your name on the website](update-your-name).
 
 Editors who can't join our GitHub organization go in
 [`data/manual-editorial-roster.yml`][manual-roster]. See
@@ -179,6 +180,27 @@ Merge your pull request before Monday's **Update Contribs & reviewers**
 run. If that pull request is already open, add your edit to it. Merging
 an older bot pull request after your edit can drop your change.
 :::
+
+(update-your-name)=
+### Update your name on the website
+
+When we add you to our website, we pull your name from your GitHub profile.
+If your profile only lists your first name, that's all we show. If your profile doesn't
+list a name, your full name will be missing from our website too.
+
+You can change how your name appears on the pyOpenSci by opening a pull request:
+
+1. Open [`data/contributors.yml`][contributors-yml] and search for your GitHub
+   username.
+2. Change the `name` field to the name you'd like us to display.
+3. Open a pull request.
+
+This updates your name on the
+[Our Community page](https://www.pyopensci.org/our-community/) and, if you're
+an editor, in the
+[editorial board listing](https://www.pyopensci.org/about-peer-review/index.html#meet-our-editorial-board)
+too. Once your pull request is merged, our workflows keep the name you chose,
+even if your GitHub profile says something different.
 
 (update-the-advisory-council)=
 ### Update the advisory council
